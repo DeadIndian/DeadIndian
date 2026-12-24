@@ -6,11 +6,11 @@
 
 <div align="center">
 
-[![Discord Status](https://raw.githubusercontent.com/GollaBharath/GollaBharath/main/discord-status.svg)](https://discordapp.com/users/972801524092776479)
-[![Spotify](https://raw.githubusercontent.com/GollaBharath/GollaBharath/main/spotify-status.svg)](https://open.spotify.com/user/31enxavrkyobb5lbp4phl33jgnwq)
-[![Local Time](https://raw.githubusercontent.com/GollaBharath/GollaBharath/main/local-time.svg)](https://www.timeanddate.com/time/zones/ist)
+[![Discord Status](https://raw.githubusercontent.com/DeadIndian/DeadIndian/main/discord-status.svg)](https://discordapp.com/users/972801524092776479)
+[![Spotify](https://raw.githubusercontent.com/DeadIndian/DeadIndian/main/spotify-status.svg)](https://open.spotify.com/user/31enxavrkyobb5lbp4phl33jgnwq)
+[![Local Time](https://raw.githubusercontent.com/DeadIndian/DeadIndian/main/local-time.svg)](https://www.timeanddate.com/time/zones/ist)
 [![wakatime](https://wakatime.com/badge/user/e5e36b5e-4ec0-4353-a95c-5e6493afd3c8.svg?style=for-the-badge)](https://wakatime.com/@e5e36b5e-4ec0-4353-a95c-5e6493afd3c8)
-![](https://komarev.com/ghpvc/?username=GollaBharath&style=for-the-badge)
+![](https://komarev.com/ghpvc/?username=DeadIndian&style=for-the-badge)
 [![Currently Learning](https://img.shields.io/badge/🧑‍💻%20Currently%20Learning-The%20Odin%20Project-007ACC?style=for-the-badge&labelColor=333333)](https://www.theodinproject.com/)
 [![Tech Stack](https://img.shields.io/badge/🌐%20Tech%20Stack-MERN%20Stack-00DC82?style=for-the-badge&labelColor=333333)](https://www.geeksforgeeks.org/mern/understand-mern-stack/)
 
@@ -19,7 +19,7 @@
 ## ✨ About Me
 
 - Student at [KMIT](https://www.kmit.in/)
-- Open Source Enthusiast and Project Admin/Maintainer of [Gamify](https://github.com/GollaBharath/Gamify)
+- Open Source Enthusiast and Project Admin/Maintainer of [Gamify](https://github.com/DeadIndian/Gamify)
 - Take a look at my favourite Open Source Project [Here](https://github.com/harshendram/Advanced-Discord-Bot)
 - Wanna see my personal projects? Check them out [Here](#my-personal-repos)
 
@@ -27,7 +27,7 @@
 
 [![LeetCode Stats](https://leetcard.jacoblin.cool/deadindian?theme=dark&font=Sarala&ext=heatmap)](https://leetcode.com/u/deadindian/)
 
-[![GitHub Streak](https://github-readme-streak-stats-vijaypur.vercel.app?user=GollaBharath&theme=dark)](https://github.com/GollaBharath)
+[![GitHub Streak](https://streak-stats.demolab.com?user=DeadIndian&theme=dark)](https://github.com/DeadIndian)
 
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-365%20hrs%2024%20mins-blue?style=flat)
@@ -126,7 +126,7 @@ Kotlin                   3 repos             ⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀�
   <a href="https://discordapp.com/users/972801524092776479">
     <img src="https://user-images.githubusercontent.com/74038190/235294015-47144047-25ab-417c-af1b-6746820a20ff.gif" width="50">
   </a>
-  <a href="https://github.com/GollaBharath">
+  <a href="https://github.com/DeadIndian">
     <img src="https://skillicons.dev/icons?i=github"/>
   </a>
   <a href="mailto:gollabharath2007@gmail.com">
@@ -144,9 +144,9 @@ Kotlin                   3 repos             ⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀�
 
 <div align='center'>
 
-[![📝 Sign My Visitor Scroll](https://img.shields.io/badge/📝%20Sign%20My%20Visitor%20Scroll-green?style=for-the-badge)](https://gist.github.com/GollaBharath/35b3b7b7354a8caf2cd4ef2b12ef0727)
-[![⭐ Star My Profile](https://img.shields.io/badge/⭐%20Star%20My%20Profile-yellow?style=for-the-badge&logo=github)](https://github.com/GollaBharath/GollaBharath/stargazers)
-[![👤 Follow Me](https://img.shields.io/badge/👤%20Follow%20Me-blue?style=for-the-badge&logo=github)](https://github.com/GollaBharath?tab=followers)
+[![📝 Sign My Visitor Scroll](https://img.shields.io/badge/📝%20Sign%20My%20Visitor%20Scroll-green?style=for-the-badge)](https://gist.github.com/DeadIndian/35b3b7b7354a8caf2cd4ef2b12ef0727)
+[![⭐ Star My Profile](https://img.shields.io/badge/⭐%20Star%20My%20Profile-yellow?style=for-the-badge&logo=github)](https://github.com/DeadIndian/DeadIndian/stargazers)
+[![👤 Follow Me](https://img.shields.io/badge/👤%20Follow%20Me-blue?style=for-the-badge&logo=github)](https://github.com/DeadIndian?tab=followers)
 
 </div>
 
@@ -154,7 +154,7 @@ Kotlin                   3 repos             ⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀�
 
 <div align='center'>
 
-[![Raise an Issue](https://img.shields.io/badge/🛠%20Raise%20an%20Issue-red?style=for-the-badge&logo=github)](https://github.com/GollaBharath/GollaBharath/issues/new)
+[![Raise an Issue](https://img.shields.io/badge/🛠%20Raise%20an%20Issue-red?style=for-the-badge&logo=github)](https://github.com/DeadIndian/DeadIndian/issues/new)
 
 </div>
 
